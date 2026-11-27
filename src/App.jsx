@@ -1,6 +1,7 @@
 import HackingCircuitAnnouncement from './components/easteregg/HackingCircuitAnnouncement.jsx';
 import HackingCircuitHUD from './components/easteregg/HackingCircuitHUD.jsx';
 import QuantumTeleportOverlay from './components/easteregg/QuantumTeleportOverlay.jsx';
+import ClassifiedTerminalHUD from './components/easteregg/ClassifiedTerminalHUD.jsx';
 import { STAGES, evaluateCircuit, NODE_TYPES } from './components/easteregg/circuitPuzzleLogic.js';
 import {
   getCompletedStations,
@@ -419,15 +420,15 @@ export default function App() {
   }, []);
 
   // -------------------------------------------------------------
-  // THE ULTIMATE BETRAYAL 💀 — SECRET VAULT & REJECTION HANDLERS
+  // PROTOCOL BLACK ICE — CLASSIFIED AIR-GAPPED VAULT SANCTUM
   // -------------------------------------------------------------
   const handleUnlockVault = useCallback(() => {
     playTeleportWarp();
     setTeleportState({
       isActive: true,
       title: 'QUANTUM TUNNELING INITIATED // AIR-GAP SECTOR',
-      message: 'WARPING TO CLASSIFIED UNDERGROUND FACILITY...',
-      subMessage: 'COORDINATES: LAT 37.7749° N, LONG 122.4194° W • ELEVATION: -42.8M (SUB-LEVEL 03)',
+      message: 'WARPING TO CLASSIFIED ZERO-DAY RESEARCH VAULT...',
+      subMessage: 'COORDINATES: CLASSIFIED SUB-LEVEL 03 • PROTOCOL BLACK ICE ENGAGED',
     });
 
     // At peak of quantum teleport warp (450ms)
@@ -444,10 +445,10 @@ export default function App() {
       setTeleportState((prev) => ({ ...prev, isActive: false }));
     }, 1100);
 
-    // After 3.2s of entering the bunker, activate the interactive terminal prompt
+    // After 2.5s of entering the bunker, activate the interactive terminal prompt
     setTimeout(() => {
       setBetrayalPhase('TERMINAL_INTERACTIVE');
-    }, 3200);
+    }, 2500);
   }, []);
 
   const handleToggleLaptopZoom = useCallback(() => {
@@ -462,7 +463,7 @@ export default function App() {
     setIsLaptopZoomed(true);
     setHackerActiveVantageId('VAULT_LAPTOP_FOCUS');
     playCorporateClick();
-    setBetrayalPhase('MOM_REVEAL');
+    setBetrayalPhase('TERMINAL_INTERACTIVE');
   }, []);
 
   const handleReturnFromBetrayal = useCallback(() => {
@@ -1475,6 +1476,19 @@ export default function App() {
           betrayalPhase={betrayalPhase}
           onRetryUnlimited={handleRetryUnlimited}
           onAddExtraTime={handleAddExtraTime}
+        />
+      )}
+
+      {/* Protocol Black Ice Classified Terminal HUD */}
+      {gameState === 'HACKING' && betrayalPhase === 'TERMINAL_INTERACTIVE' && (
+        <ClassifiedTerminalHUD
+          isOpen={true}
+          onClose={() => {
+            setBetrayalPhase('BUNKER_ROAM');
+            setIsLaptopZoomed(false);
+            setHackerActiveVantageId('VAULT_CHAMBER');
+          }}
+          onReturnToPortfolio={handleReturnFromBetrayal}
         />
       )}
 

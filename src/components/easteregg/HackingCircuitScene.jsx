@@ -2,7 +2,7 @@ import React, { useMemo, useRef, useState, useEffect } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { NODE_TYPES, getActivePorts } from './circuitPuzzleLogic.js';
-import SecretVaultRoom3D from './UltimateBetrayal3D.jsx';
+import ClassifiedVaultSanctum3D from './ClassifiedVaultSanctum3D.jsx';
 import {
   playCircuitRotate,
   playSelectNode,
@@ -1295,9 +1295,9 @@ export default function HackingCircuitScene({
         color="#00f0ff"
       />
 
-      {/* 1. When in Secret Bunker Mode: Render the Standalone Dedicated 360° Bunker World */}
+      {/* 1. When in Secret Bunker Mode: Render the Standalone Dedicated 360° Classified Vault Sanctum */}
       {betrayalPhase && betrayalPhase !== 'NONE' ? (
-        <SecretVaultRoom3D
+        <ClassifiedVaultSanctum3D
           isOpen={isVaultOpen}
           isLaptopZoomed={isLaptopZoomed}
           onToggleLaptopZoom={onToggleLaptopZoom}

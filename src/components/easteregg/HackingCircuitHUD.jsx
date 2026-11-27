@@ -570,30 +570,30 @@ export default function HackingCircuitHUD({
       {isVictory && stageIndex === totalStages - 1 && (!betrayalPhase || betrayalPhase === 'NONE') && (
         <div className="hacker-modal-backdrop" style={{ pointerEvents: 'auto' }}>
           <div className="hacker-dialog-card final-victory-card">
-            <div className="dialog-badge final-badge" style={{ borderColor: '#f59e0b', color: '#fbbf24' }}>
+            <div className="dialog-badge final-badge" style={{ borderColor: '#00f0ff', color: '#00f0ff' }}>
               <Zap size={14} />
-              <span>CLASSIFIED VAULT SIGNAL DETECTED</span>
+              <span>PROTOCOL BLACK ICE // ACCESS GRANTED</span>
             </div>
-            <h2 className="dialog-title final-title">FACILITY OVERRIDE ACHIEVED</h2>
+            <h2 className="dialog-title final-title">AIR-GAP OVERRIDE COMPLETE</h2>
 
-            <div className="hacker-clearance-badge" style={{ borderColor: '#f59e0b', background: 'rgba(245, 158, 11, 0.12)' }}>
+            <div className="hacker-clearance-badge" style={{ borderColor: '#00f0ff', background: 'rgba(0, 240, 255, 0.12)' }}>
               <div className="clearance-hex-icon">
-                <ShieldCheck size={32} color="#fbbf24" />
+                <ShieldCheck size={32} color="#00f0ff" />
               </div>
               <div className="clearance-details">
-                <span className="clearance-rank" style={{ color: '#fde68a' }}>ULTIMATE CLEARANCE UNLOCKED</span>
-                <strong className="clearance-code" style={{ color: '#fbbf24' }}>THE ULTIMATE SECRET</strong>
-                <span className="clearance-sub">CLASSIFIED SYSTEM VAULT IS READY FOR BREACH</span>
+                <span className="clearance-rank" style={{ color: '#bae6fd' }}>LEVEL 5 SECURITY CLEARANCE</span>
+                <strong className="clearance-code" style={{ color: '#00f0ff' }}>CLASSIFIED RESEARCH SANCTUM</strong>
+                <span className="clearance-sub">PNEUMATIC BLAST DOORS DECOMPRESSED</span>
               </div>
             </div>
 
-            <div className="secret-transmission-box" style={{ borderColor: 'rgba(245, 158, 11, 0.4)' }}>
-              <div className="transmission-header" style={{ color: '#fbbf24' }}>
+            <div className="secret-transmission-box" style={{ borderColor: 'rgba(0, 240, 255, 0.4)' }}>
+              <div className="transmission-header" style={{ color: '#00f0ff' }}>
                 <Terminal size={12} />
-                <span>SECURE TRANSMISSION // ACCESS AUTHORIZATION</span>
+                <span>SECURE TRANSMISSION // ROOT AUTHORIZATION</span>
               </div>
-              <p className="transmission-text" style={{ color: '#fef08a' }}>
-                “You have breached a system that remained inaccessible for decades. You are now authorized to access the ultimate secret.”
+              <p className="transmission-text" style={{ color: '#e0f2fe' }}>
+                “Physical air-gap network mesh successfully bypassed. You are authorized to access the classified zero-day research repository and offensive AI lab.”
               </p>
             </div>
 
@@ -608,7 +608,7 @@ export default function HackingCircuitHUD({
               </div>
               <div className="stat-chip">
                 <span className="stat-label">STATUS</span>
-                <strong className="stat-val" style={{ color: '#fbbf24' }}>VAULT READY</strong>
+                <strong className="stat-val" style={{ color: '#00f0ff' }}>SANCTUM UNLOCKED</strong>
               </div>
             </div>
 
@@ -617,9 +617,9 @@ export default function HackingCircuitHUD({
                 type="button"
                 className="dialog-btn-primary"
                 style={{
-                  background: 'linear-gradient(135deg, #f59e0b, #d97706)',
-                  borderColor: '#fbbf24',
-                  boxShadow: '0 0 25px rgba(245, 158, 11, 0.5)',
+                  background: 'linear-gradient(135deg, #0284c7, #0369a1)',
+                  borderColor: '#38bdf8',
+                  boxShadow: '0 0 25px rgba(2, 132, 199, 0.5)',
                   fontSize: '13px',
                   fontWeight: '800',
                   letterSpacing: '0.06em',
@@ -627,7 +627,7 @@ export default function HackingCircuitHUD({
                 onClick={onUnlockVault}
               >
                 <Zap size={16} />
-                <span>BREACH THE FINAL SECRET VAULT 💀</span>
+                <span>ENTER CLASSIFIED VAULT SANCTUM</span>
               </button>
 
               <button
